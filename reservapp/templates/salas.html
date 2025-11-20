@@ -1,0 +1,20 @@
+{% load static %}
+
+<link rel="stylesheet" type="text/css" href="{% static 'css\estilos.css' %}">
+
+<h2>{{ sala.nombre }}</h2>
+
+<p>Capacidad: {{ sala.capacidad }}</p>
+
+{% if sala.disponible %}
+    <p>Estado: Disponible</p>
+{% else %}
+    <p>Estado: Reservada</p>
+    <p>Inicio: {{ reserva.hora_inicio }}</p>
+    <p>Término: {{ reserva.hora_termino }}</p>
+
+{% endif %}
+
+<a href="{% url 'main' %}">
+    <button>Volver</button>
+</a>

@@ -1,0 +1,27 @@
+{% load static %}
+
+<img src="{% static 'img\dolor.png' %}" alt="dolor" class="imagen-chistosita">
+<img src="{% static 'img\dolor2.png' %}" alt="dolor2" class="imagen-dolorosa">
+<link rel="stylesheet" type="text/css" href="{% static 'css\estilos.css' %}">
+
+<h1>Salas de Estudio</h1>
+
+{% for sala in salas %}
+    <div class="sala">
+        <h3>{{ sala.nombre }}</h3>
+        <p>Capacidad: {{ sala.capacidad }}</p>
+        <p>
+            {% if sala.disponible %}
+                Disponible
+            {% else %}
+                Reservada
+            {% endif %}
+        </p>
+
+        <a href="{% url 'salas' sala.id %}">Ver detalle</a>
+
+        {% if sala.disponible %}
+            <a href="{% url 'reservar' %}?sala_id={{ sala.id }}">Reservar</a>
+        {% endif %}
+    </div>
+{% endfor %}

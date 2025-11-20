@@ -1,0 +1,73 @@
+
+body {
+    font-family: 'Comic Sans Ms', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #9e9e9e;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    color: #333;
+}
+
+div {
+    background-color: #fff;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    max-width: 500; /*esto es pa los cuadrados, DON'T FORGET */
+}
+
+button {
+    background-color: #66a768;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 5px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #66a768;
+}
+
+a {
+    text-decoration: none;
+}
+
+form {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+input, select {
+    padding: 5px;
+    margin: 5px 0 15px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+.imagen-chistosita {
+    position: fixed;      
+    top: 25%;            
+    right: 260;           
+    transform: translateY(-50%); 
+    width: 800px;         
+    height: auto;
+    z-index: 10;          
+}
+
+.imagen-dolorosa {
+    position: fixed;      
+    top: 70%;            
+    right: 260;            
+    transform: translateY(-50%); 
+    width: 800px;         
+    height: auto;
+    z-index: 10;          
+}

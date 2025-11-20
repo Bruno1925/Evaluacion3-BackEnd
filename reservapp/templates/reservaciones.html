@@ -1,0 +1,20 @@
+{% load static %}
+
+<link rel="stylesheet" type="text/css" href="{% static 'css\estilos.css' %}">
+
+<h2>Crear Reserva</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+
+    {% if hora_termino_preview %}
+        <p>Hora término (calculada): {{ reserva.hora_termino_calculada }}</p>
+
+    {% endif %}
+
+    <button type="submit">Reservar</button>
+</form>
+<a href="{% url 'main' %}">
+    <button>Volver</button>
+</a>
